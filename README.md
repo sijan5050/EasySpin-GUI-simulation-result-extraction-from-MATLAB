@@ -8,9 +8,9 @@ Scripts for  parameters, simulated data, original data, uncertainties, and file 
 clc;
 
 % ---------- USER SETTINGS: EDIT THESE TWO LINES ----------
-LABEL      = 'CuTIM_63Cu_21p_final';   % unique tag; nothing gets overwritten
+LABEL      = 'filename final';   % unique tag; nothing gets overwritten
 resultVar  = 'result';                 % name you typed in the GUI export dialog
-DTAFILE    = 'CuTIM(CH3CN).DTA';
+DTAFILE    = 'filename.DTA';
 % ---------------------------------------------------------
 
 %% --- SECTION 0: fetch the exported result struct --------------------
