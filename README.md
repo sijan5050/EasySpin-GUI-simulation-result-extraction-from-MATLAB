@@ -1,7 +1,7 @@
 # EasySpin-GUI-simulation-result-extraction-from-MATLAB
 Scripts for  parameters, simulated data, original data, uncertainties, and file saves, all in one go.
 %% ============================================================
-%  CuTIM esfit post-processing: export, report, and save
+%  Filename esfit post-processing: export, report, and save
 %  Run AFTER exporting the GUI fit to the workspace via
 %  "Fit parameter sets" -> export
 %  ============================================================
